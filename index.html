@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кнопки з JavaScript</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(to right, #74ebd5, #ACB6E5);
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background: #333;
+      padding: 20px;
+    }
+
+    button {
+      background: #68fcd4;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      margin: 0 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0097a7;
+      transform: scale(1.1);
+    }
+
+    section {
+      height: 500px;
+      padding: 40px;
+    }
+
+    #about { background: #f9f9f9; }
+    #projects { background: #e3f2fd; }
+    #contact { background: #f1f8e9; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <button onclick="scrollToSection('about')">Про мене</button>
+    <button onclick="scrollToSection('projects')">Проєкти</button>
+    <button onclick="scrollToSection('contact')">Контакти</button>
+  </nav>
+
+  <section id="about">
+    <h2>Про мене</h2>
+    <p>Це секція з інформацією про мене.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Мої проєкти</h2>
+    <p> ІТ-роботи.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Контакти</h2>
+    <p>Email: Jaroslava25122013@gmail.com</p>
+        <p>GitHub:yasyaasavenok</p>
+  </section>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+    }
+  </script>
+
+</body>
+</html>
+ 
